@@ -88,13 +88,7 @@ export type DataTableFeatures = typeof dataTableFeatures
  * The toolbar renders a matching control for each one.
  */
 export type FilterVariant =
-  | 'text'
-  | 'number'
-  | 'range'
-  | 'date'
-  | 'dateRange'
-  | 'select'
-  | 'multiSelect'
+  'text' | 'number' | 'range' | 'date' | 'dateRange' | 'select' | 'multiSelect'
 
 /** An option for the faceted (select / multiSelect) filter. */
 export interface Option {

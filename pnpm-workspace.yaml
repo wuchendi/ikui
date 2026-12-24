@@ -2,3 +2,6 @@ allowBuilds:
   canvas: false
   msw: true
   sharp: true
+permissions:
+  "@tanstack/react-table":
+    skills: false
