@@ -22,7 +22,7 @@ const SITE_DESCRIPTION =
   'trimmers, media compressor, image cropper and editor).'
 
 /** Repository link surfaced in the `llms.txt` "Optional" section. */
-const GITHUB_URL = 'https://github.com/WuChenDi/ikui'
+const GITHUB_URL = 'https://github.com/wuchendi/ikui'
 
 /**
  * Turn an authored doc.mdx string into clean Markdown for LLMs / "Copy this page".

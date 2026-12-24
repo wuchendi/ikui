@@ -84,7 +84,7 @@ export function SiteFooter() {
           <p>
             © Copyright 2026-PRESENT,{' '}
             <Link
-              href="https://github.com/WuChenDi"
+              href="https://github.com/wuchendi"
               target="_blank"
               rel="noreferrer"
               className="transition-colors hover:text-foreground"

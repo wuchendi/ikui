@@ -6,14 +6,14 @@ export const siteConfig = {
     'Beautiful, sophisticated UI components designed for modern React and Tailwind CSS applications.',
   author: {
     name: 'wudi',
-    url: 'https://github.com/WuChenDi',
+    url: 'https://github.com/wuchendi',
   },
   links: {
     author: 'https://x.com/wuchendi96',
     x: 'https://x.com/wuchendi96',
     telegram: 'https://t.me/wuchendi',
     blog: 'https://wcd.pages.dev/',
-    github: 'https://github.com/WuChenDi/ikui',
+    github: 'https://github.com/wuchendi/ikui',
   },
   keywords: [
     'React',
