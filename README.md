@@ -8,9 +8,9 @@
 </p>
 
 <div align="center">
-  <a href="https://github.com/WuChenDi/ikui/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/WuChenDi/ikui"></a>
+  <a href="https://github.com/wuchendi/ikui/stargazers"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/wuchendi/ikui"></a>
   <a href="https://x.com/wuchendi96"><img alt="Twitter Follow" src="https://img.shields.io/twitter/follow/wuchendi96"></a>
-  <a href="https://github.com/WuChenDi/ikui/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
+  <a href="https://github.com/wuchendi/ikui/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/badge/License-MIT-yellow.svg"></a>
   <a href="https://t.me/wuchendi"><img alt="Telegram" src="https://img.shields.io/badge/Telegram-join-blue.svg"></a>
   <a href="https://wcd.pages.dev/"><img alt="Blog" src="https://img.shields.io/badge/Blog-read-orange.svg"></a>
 </div>
@@ -106,7 +106,7 @@ Browse the full catalog with live previews at
 - **Tailwind CSS v4** (CSS-first, no config file)
 - **Base UI** (`@base-ui/react`) as the only UI primitive layer
 - **MDX** docs with Shiki highlighting
-- **Biome** for lint + format, **TypeScript 7** (strict), **pnpm 12**, **Node ≥ 22**
+- **Biome** for lint + format, **TypeScript 7** (strict), **pnpm 12**, **Node ≥ 24**
 
 ## Documentation
 
@@ -115,7 +115,7 @@ Visit https://ik-ui.pages.dev/docs to view the documentation.
 ## Contributing
 
 You only need to change 4 files to add a new component. See the
-[contributing guide](https://github.com/WuChenDi/ikui/blob/main/CONTRIBUTING.md).
+[contributing guide](https://github.com/wuchendi/ikui/blob/main/CONTRIBUTING.md).
 
 ## Community
 
@@ -123,9 +123,9 @@ Have questions, comments or feedback? Reach out on [Telegram](https://t.me/wuche
 
 ## Star History
 
-[![Star History Chart](https://api.star-history.com/svg?repos=WuChenDi/ikui&type=Date)](https://www.star-history.com/#WuChenDi/ikui&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=wuchendi/ikui&type=Date)](https://www.star-history.com/#wuchendi/ikui&Date)
 
 ## License
 
-[MIT](./LICENSE) License © 2026-PRESENT [wudi](https://github.com/WuChenDi)
+[MIT](./LICENSE) License © 2026-PRESENT [wudi](https://github.com/wuchendi)
 
