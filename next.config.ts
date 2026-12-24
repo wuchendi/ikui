@@ -5,8 +5,16 @@ import { generateLlmMarkdownFiles } from './src/lib/llm'
 
 const nextConfig: NextConfig = {
   trailingSlash: false,
+  agentRules: false,
   experimental: {
-    useTypeScriptCli: true,
+    agentUpgrade: false,
+  },
+  turbopack: {
+    rules: {
+      '*.css': {
+        loaders: ['@tailwindcss/turbopack'],
+      },
+    },
   },
   images: {
     remotePatterns: [

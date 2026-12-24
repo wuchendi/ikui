@@ -449,7 +449,7 @@ class ParticleEngine {
     this.wrapperElement = (options.wrapperElement ||
       this.srcImage.parentElement) as HTMLElement
     this.image.onload = () => this.emit('imageLoaded', options)
-    this.image.crossOrigin = 'Anonymous'
+    this.image.crossOrigin = 'anonymous'
     if (options.addTimestamp) {
       this.imageUrl += /\?/.test(this.imageUrl)
         ? '&d=' + Date.now()
